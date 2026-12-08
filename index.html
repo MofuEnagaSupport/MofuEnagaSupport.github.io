@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MofuEnaga — Privacy Policy / 隱私權政策</title>
+  <style>
+    :root {
+      --bg: #fff8f0;
+      --bg-accent: #eef5fb;
+      --card: #ffffff;
+      --ink: #3c2e26;
+      --muted: #76645a;
+      --border: #e5d8c8;
+      --primary: #4c82a8;
+      --primary-soft: #e7f2f9;
+      --warm: #f7efe4;
+      --shadow: 0 10px 30px rgba(60, 46, 38, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans JP",
+        "Noto Sans SC", "Noto Sans KR", "PingFang TC", "Hiragino Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, var(--bg-accent) 0%, transparent 40%),
+        radial-gradient(circle at 88% 12%, #f9ede0 0%, transparent 38%),
+        var(--bg);
+      line-height: 1.75;
+      padding: 24px 16px 56px;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 36px 34px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 24px 20px;
+        border-radius: 18px;
+      }
+    }
+
+    .hero {
+      text-align: center;
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--warm);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 4px 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .meta {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .lead {
+      background: var(--warm);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 0 0 24px;
+      font-size: 15px;
+    }
+
+    section {
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact-box {
+      background: var(--primary-soft);
+      border: 1px solid #cde1f0;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box strong {
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-bar" id="langBar" aria-label="Language Selector"></nav>
+    <main class="card" id="policyCard"></main>
+    <footer>
+      <span>MofuEnaga (com.mofuenaga.game)</span>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 上架前請確認以下聯絡信箱與開發者顯示名稱（修改此處即會同步套用至全部 8 種語言）
+    // =========================================================================
+    const CONFIG = {
+      packageId: "com.mofuenaga.game",
+      developerName: "Mofu Studio",
+      supportEmail: "mofuenaga.support@gmail.com",
+      effectiveDate: "2026-12-07",
+      googlePrivacyUrl: "https://policies.google.com/privacy",
+      googleAdsUrl: "https://policies.google.com/technologies/ads"
+    };
+
+    const LANGS = [
+      { code: "zh-TW", label: "繁體中文" },
+      { code: "zh-CN", label: "简体中文" },
+      { code: "ja", label: "日本語" },
+      { code: "en", label: "English" },
+      { code: "ko", label: "한국어" },
+      { code: "de", label: "Deutsch" },
+      { code: "fr", label: "Français" },
+      { code: "es", label: "Español" }
+    ];
+
+    const CONTENT = {
+      "zh-TW": {
+        htmlLang: "zh-Hant",
+        badge: "雪之妖精 · MofuEnaga",
+        title: "隱私權政策",
+        subtitle: "適用於 Android 應用程式《雪之妖精（MofuEnaga）》",
+        updated: `生效與更新日期：${CONFIG.effectiveDate}　｜　Package ID：${CONFIG.packageId}`,
+        lead: `感謝您遊玩《雪之妖精（MofuEnaga）》（由 ${CONFIG.developerName} 開發與維護）。我們非常重視您的個人隱私，本政策說明本應用程式如何處理您的裝置資料與第三方服務資訊。`,
+        sections: [
+          {
+            h: "1. 遊戲進度與本機儲存資料",
+            p: [
+              "本應用程式不需註冊帳號或登入即可遊玩。您的所有關卡進度、星數、收藏、每日挑戰紀錄及偏好設定（如語言、音量、震動與主題樣式）皆僅儲存於您的裝置本機，不會上傳至開發者伺服器。"
+            ]
+          },
+          {
+            h: "2. 廣告服務（Google AdMob）",
+            p: [
+              "本應用程式使用 Google AdMob 提供自願觀看的激勵式廣告（例如復活、領取提示券或補簽每日挑戰）。Google AdMob 可能會依 Google 隱私權與條款自動收集或使用以下資訊以提供、衡量廣告與防範詐欺："
+            ],
+            ul: [
+              "裝置廣告識別碼（Google Advertising ID / AAID）",
+              "約略位置（源自 IP 位址）、裝置型號、作業系統版本與應用程式診斷資訊",
+              "廣告互動資料（曝光與點擊事件）"
+            ],
+            links: [
+              { text: "Google 隱私權政策", url: CONFIG.googlePrivacyUrl },
+              { text: "Google 廣告技術與隱私說明", url: CONFIG.googleAdsUrl }
+            ],
+            after: "您隨時可在 Android 裝置的「設定 → Google → 廣告」中重設或停用個人化廣告識別碼。"
+          },
+          {
+            h: "3. 應用程式內購（Google Play 結帳服務）",
+            p: [
+              "若您購買「雪國應援包」等一次性應用程式內購商品，交易與付款流程完全由 Google Play 處理。本應用程式僅接收 Google Play 回傳的購買狀態以解鎖對應權益，絕不會接觸、收集或儲存您的信用卡或付款帳戶資料。"
+            ]
+          },
+          {
+            h: "4. 本機每日挑戰提醒通知",
+            p: [
+              "若您於設定中開啟每日挑戰提醒並授予通知權限（POST_NOTIFICATIONS），系統僅會在您的裝置本機排程提醒通知，不會傳送任何推播權杖（Token）或個人資料至外部伺服器。您可隨時於遊戲設定或 Android 系統設定中關閉通知。"
+            ]
+          },
+          {
+            h: "5. 兒童隱私保護",
+            p: [
+              "本應用程式面向一般大眾（13 歲以上使用者），不會刻意收集未滿 13 歲兒童的個人識別資料。若家長或監護人認為本應用程式在不知情的情況下涉及兒童資料，請透過下方信箱聯繫我們，我們將盡速協助處理。"
+            ]
+          },
+          {
+            h: "6. 資料保存與刪除方式",
+            p: [
+              "開發者不持有任何雲端使用者資料庫。若您想清除本應用程式於裝置上儲存的所有進度與設定，只需於 Android 裝置的「設定 → 應用程式 → 雪之妖精 → 儲存空間」清除資料，或直接解除安裝本應用程式即可。"
+            ]
+          },
+          {
+            h: "7. 政策修訂與聯絡方式",
+            p: [
+              "我們可能會配合法規或功能更新修訂本隱私權政策，修訂後將直接更新於本頁面並標示最新生效日期。若您對本政策有任何疑問，歡迎透過以下信箱與我們聯繫："
+            ],
+            contact: true
+          }
+        ],
+        contactLabel: "客服信箱：",
+        devLabel: "開發者："
+      },
+      "zh-CN": {
+        htmlLang: "zh-Hans",
+        badge: "雪之妖精 · MofuEnaga",
+        title: "隐私权政策",
+        subtitle: "适用于 Android 应用程序《雪之妖精（MofuEnaga）》",
+        updated: `生效与更新日期：${CONFIG.effectiveDate}　｜　Package ID：${CONFIG.packageId}`,
+        lead: `感谢您游玩《雪之妖精（MofuEnaga）》（由 ${CONFIG.developerName} 开发与维护）。我们重视您的个人隐私，本政策说明本应用如何处理设备数据及第三方服务信息。`,
+        sections: [
+          {
+            h: "1. 游戏进度与本地存储数据",
+            p: [
+              "本应用无需注册账号即可游玩。您的关卡进度、星数、收藏、每日挑战记录及个人设置均仅保存在您的设备本地，不会上传至开发者服务器。"
+            ]
+          },
+          {
+            h: "2. 广告服务（Google AdMob）",
+            p: [
+              "本应用使用 Google AdMob 提供自愿观看的激励视频广告。Google AdMob 可能会依据 Google 隐私政策收集或使用设备广告标识符、粗略位置（IP）、设备信息、诊断数据及广告互动记录，用于广告投放与反欺诈。"
+            ],
+            links: [
+              { text: "Google 隐私权政策", url: CONFIG.googlePrivacyUrl },
+              { text: "Google 广告隐私说明", url: CONFIG.googleAdsUrl }
+            ],
+            after: "您可随时在 Android 设备的“设置 → Google → 广告”中重置或停用个性化广告。"
+          },
+          {
+            h: "3. 应用内购（Google Play 结算）",
+            p: [
+              "所有应用内购交易均由 Google Play 安全处理。本应用仅获取购买确认状态以解锁权益，不会收集或保存您的支付方式与账单信息。"
+            ]
+          },
+          {
+            h: "4. 本地提醒通知",
+            p: [
+              "若您开启每日挑战提醒，通知仅在您的设备本地排程，不向外部服务器发送任何数据。您可随时在应用内或系统设置中关闭通知。"
+            ]
+          },
+          {
+            h: "5. 儿童隐私与数据删除",
+            p: [
+              "本应用面向 13 岁及以上一般用户，不会主动收集儿童个人信息。由于所有存档仅存放于本地，您可随时通过系统应用设置清除数据或卸载应用以彻底删除全部本地记录。"
+            ]
+          },
+          {
+            h: "6. 联系我们",
+            p: ["如对本隐私权政策有任何疑问，请联系："],
+            contact: true
+          }
+        ],
+        contactLabel: "联系邮箱：",
+        devLabel: "开发者："
+      },
+      "ja": {
+        htmlLang: "ja",
+        badge: "もふえなが · MofuEnaga",
+        title: "プライバシーポリシー",
+        subtitle: "Android アプリ『もふえなが（MofuEnaga）』",
+        updated: `発効・改定日：${CONFIG.effectiveDate} ｜ Package ID：${CONFIG.packageId}`,
+        lead: `『もふえなが（MofuEnaga）』（開発：${CONFIG.developerName}）をご利用いただきありがとうございます。本ポリシーは、本アプリにおける端末データおよび第三者サービスの取り扱いについて説明します。`,
+        sections: [
+          {
+            h: "1. セーブデータおよび端末内情報",
+            p: [
+              "本アプリはアカウント登録不要でお楽しみいただけます。ステージの進行状況、コレクション、デイリーチャレンジ記録、言語・音量などの設定はお使いの端末内のみに保存され、開発者のサーバーへ送信されることはありません。"
+            ]
+          },
+          {
+            h: "2. 広告配信（Google AdMob）",
+            p: [
+              "本アプリでは任意視聴のリワード広告の配信に Google AdMob を利用しています。Google AdMob は広告配信・計測・不正防止のため、Google のポリシーに基づき広告 ID、おおよその位置情報（IP 由来）、端末情報、診断情報および広告とのやり取りを収集・使用する場合があります。"
+            ],
+            links: [
+              { text: "Google プライバシーポリシー", url: CONFIG.googlePrivacyUrl },
+              { text: "Google 広告に関する説明", url: CONFIG.googleAdsUrl }
+            ],
+            after: "広告のパーソナライズ設定は、Android 端末の「設定 → Google → 広告」からいつでも変更・リセットできます。"
+          },
+          {
+            h: "3. アプリ内課金（Google Play）",
+            p: [
+              "アプリ内課金（「雪国サポーターパック」等）の決済はすべて Google Play により安全に処理されます。当アプリがクレジットカード情報や決済詳細を取得・保存することはありません。"
+            ]
+          },
+          {
+            h: "4. ローカル通知",
+            p: [
+              "デイリーリマインダーを有効にした場合、通知はお使いの端末内のみでスケジュールされ、外部サーバーへ送信されません。通知はアプリ設定または端末設定からいつでもオフにできます。"
+            ]
+          },
+          {
+            h: "5. お子様のプライバシーとデータ削除",
+            p: [
+              "本アプリは 13 歳以上の一般ユーザーを対象としており、13 歳未満のお子様から意図的に個人情報を収集することはありません。端末内のセーブデータは、アプリのストレージ消去またはアンインストールによりいつでも完全に削除できます。"
+            ]
+          },
+          {
+            h: "6. お問い合わせ",
+            p: ["本ポリシーに関するご質問は、下記までご連絡ください。"],
+            contact: true
+          }
+        ],
+        contactLabel: "お問い合わせ：",
+        devLabel: "開発者："
+      },
+      "en": {
+        htmlLang: "en",
+        badge: "MofuEnaga · Snow Fairy Puzzle",
+        title: "Privacy Policy",
+        subtitle: "For the Android application MofuEnaga",
+        updated: `Effective & Last Updated: ${CONFIG.effectiveDate} | Package ID: ${CONFIG.packageId}`,
+        lead: `Thank you for playing MofuEnaga, developed by ${CONFIG.developerName}. We respect your privacy. This Privacy Policy explains how the app handles local data and third-party services.`,
+        sections: [
+          {
+            h: "1. Local Save Data & Preferences",
+            p: [
+              "MofuEnaga requires no account registration or login. All puzzle progress, stars, collections, daily challenge records, and settings (such as language, audio, haptics, and visual themes) are stored strictly locally on your device and are never uploaded to developer servers."
+            ]
+          },
+          {
+            h: "2. Advertising (Google AdMob)",
+            p: [
+              "MofuEnaga uses Google AdMob to serve optional rewarded video ads (such as reviving in a level, earning hint tickets, or making up a daily challenge). Under Google's policies, Google AdMob may automatically collect and process:"
+            ],
+            ul: [
+              "Device Advertising ID (Google Advertising ID / AAID)",
+              "Approximate location (derived from IP address), device information, OS version, and app diagnostics",
+              "Ad interaction data (impressions, views, clicks) for ad delivery and fraud prevention"
+            ],
+            links: [
+              { text: "Google Privacy Policy", url: CONFIG.googlePrivacyUrl },
+              { text: "How Google Uses Advertising Data", url: CONFIG.googleAdsUrl }
+            ],
+            after: "You can reset or opt out of personalized ads at any time via Android Settings → Google → Ads."
+          },
+          {
+            h: "3. In-App Purchases (Google Play Billing)",
+            p: [
+              "Optional one-time in-app purchases (such as the Supporter Pack) are processed exclusively by Google Play. MofuEnaga only receives purchase entitlement status from Google Play and never accesses or stores your credit card or payment information."
+            ]
+          },
+          {
+            h: "4. Local Notifications",
+            p: [
+              "If you enable daily challenge reminders and grant notification permission (POST_NOTIFICATIONS), reminders are scheduled strictly on your device without transmitting push tokens or personal data to any external server. You may disable reminders anytime in app settings or Android settings."
+            ]
+          },
+          {
+            h: "5. Children's Privacy",
+            p: [
+              "MofuEnaga is intended for a general audience aged 13 and older and does not knowingly collect personal information from children under 13. If you believe a child has provided personal data in connection with the app, please contact us so we can address it promptly."
+            ]
+          },
+          {
+            h: "6. Data Retention & Deletion",
+            p: [
+              "We do not maintain external user databases. To delete all locally stored game data, clear the app's storage in your Android device settings or uninstall MofuEnaga."
+            ]
+          },
+          {
+            h: "7. Changes & Contact Us",
+            p: [
+              "We may update this Privacy Policy as needed to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date. If you have questions, please contact us:"
+            ],
+            contact: true
+          }
+        ],
+        contactLabel: "Support Email:",
+        devLabel: "Developer:"
+      },
+      "ko": {
+        htmlLang: "ko",
+        badge: "모후에나가 · MofuEnaga",
+        title: "개인정보 처리방침",
+        subtitle: "Android 앱 MofuEnaga 적용",
+        updated: `시행 및 최종 수정일: ${CONFIG.effectiveDate} | Package ID: ${CONFIG.packageId}`,
+        lead: `${CONFIG.developerName}에서 개발한 MofuEnaga를 이용해 주셔서 감사합니다. 본 방침은 앱의 로컬 데이터 및 제3자 서비스 처리 방식을 안내합니다.`,
+        sections: [
+          {
+            h: "1. 로컬 저장 데이터",
+            p: ["계정 가입 없이 플레이할 수 있으며, 모든 퍼즐 진행도, 컬렉션, 일일 챌린지 기록 및 설정은 사용자 기기 내부에만 저장되고 개발자 서버로 전송되지 않습니다."]
+          },
+          {
+            h: "2. 광고 서비스 (Google AdMob)",
+            p: ["선택형 보상 동영상 광고 제공을 위해 Google AdMob을 사용합니다. Google AdMob은 광고 제공 및 부정 행위 방지를 위해 Google 정책에 따라 광고 ID, 대략적인 위치(IP 기반), 기기 정보 및 광고 상호작용 데이터를 처리할 수 있습니다."],
+            links: [
+              { text: "Google 개인정보처리방침", url: CONFIG.googlePrivacyUrl },
+              { text: "Google 광고 기술 안내", url: CONFIG.googleAdsUrl }
+            ],
+            after: "Android 설정 → Google → 광고에서 언제든지 맞춤 광고를 재설정하거나 해제할 수 있습니다."
+          },
+          {
+            h: "3. 인앱 결제 (Google Play)",
+            p: ["모든 인앱 결제는 Google Play를 통해 안전하게 처리되며, 당사는 결제 수단 정보를 수집하거나 저장하지 않습니다."]
+          },
+          {
+            h: "4. 로컬 알림 및 데이터 삭제",
+            p: ["일일 챌린지 알림은 기기 내부에서만 예약됩니다. 본 앱은 만 13세 이상 일반 사용자를 대상으로 하며, 앱 데이터 삭제 또는 앱 제거를 통해 모든 로컬 기록을 완전히 삭제할 수 있습니다."]
+          },
+          {
+            h: "5. 문의처",
+            p: ["개인정보 처리방침에 대한 문의는 아래 이메일로 연락해 주세요."],
+            contact: true
+          }
+        ],
+        contactLabel: "문의 이메일:",
+        devLabel: "개발자:"
+      },
+      "de": {
+        htmlLang: "de",
+        badge: "MofuEnaga",
+        title: "Datenschutzerklärung",
+        subtitle: "Für die Android-App MofuEnaga",
+        updated: `Stand: ${CONFIG.effectiveDate} | Package ID: ${CONFIG.packageId}`,
+        lead: `Vielen Dank, dass du MofuEnaga (${CONFIG.developerName}) spielst. Diese Datenschutzerklärung erläutert den Umgang mit lokalen Spieldaten und Diensten von Drittanbietern.`,
+        sections: [
+          {
+            h: "1. Lokale Spielstände",
+            p: ["Für MofuEnaga ist kein Benutzerkonto erforderlich. Alle Fortschritte, Sammlungen und Einstellungen werden ausschließlich lokal auf deinem Gerät gespeichert und nicht an Entwicklerserver übertragen."]
+          },
+          {
+            h: "2. Werbung (Google AdMob)",
+            p: ["Optionale belohnte Werbevideos werden über Google AdMob bereitgestellt. Google AdMob kann gemäß den Google-Richtlinien Geräte-Werbe-IDs, ungefähre Standortdaten (über IP), Geräteinformationen sowie Werbeinteraktionen verarbeiten."],
+            links: [
+              { text: "Google-Datenschutzerklärung", url: CONFIG.googlePrivacyUrl },
+              { text: "Google-Hinweise zu Werbung", url: CONFIG.googleAdsUrl }
+            ],
+            after: "Du kannst personalisierte Werbung jederzeit in den Android-Einstellungen unter Google → Werbung verwalten oder zurücksetzen."
+          },
+          {
+            h: "3. In-App-Käufe (Google Play)",
+            p: ["Optionale In-App-Käufe werden ausschließlich über Google Play abgewickelt. Wir erhalten oder speichern keinerlei Zahlungsdaten."]
+          },
+          {
+            h: "4. Lokale Benachrichtigungen & Löschung",
+            p: ["Tägliche Erinnerungen werden nur lokal auf deinem Gerät geplant. Die App richtet sich an ein allgemeines Publikum ab 13 Jahren. Durch Löschen der App-Daten oder Deinstallieren werden alle lokalen Daten vollständig entfernt."]
+          },
+          {
+            h: "5. Kontakt",
+            p: ["Bei Fragen zum Datenschutz erreichst du uns unter:"],
+            contact: true
+          }
+        ],
+        contactLabel: "Kontakt-E-Mail:",
+        devLabel: "Entwickler:"
+      },
+      "fr": {
+        htmlLang: "fr",
+        badge: "MofuEnaga",
+        title: "Politique de confidentialité",
+        subtitle: "Pour l'application Android MofuEnaga",
+        updated: `Dernière mise à jour : ${CONFIG.effectiveDate} | Package ID : ${CONFIG.packageId}`,
+        lead: `Merci de jouer à MofuEnaga (${CONFIG.developerName}). Cette politique décrit comment l'application gère vos données locales et les services tiers.`,
+        sections: [
+          {
+            h: "1. Données enregistrées localement",
+            p: ["Aucun compte n'est requis. Votre progression, vos collections et vos préférences sont stockées uniquement sur votre appareil et ne sont jamais envoyées vers nos serveurs."]
+          },
+          {
+            h: "2. Publicités récompensées (Google AdMob)",
+            p: ["Les vidéos récompensées optionnelles sont diffusées par Google AdMob, qui peut traiter l'identifiant publicitaire de l'appareil, la position approximative (IP), les informations techniques et les interactions publicitaires conformément aux règles de Google."],
+            links: [
+              { text: "Règles de confidentialité Google", url: CONFIG.googlePrivacyUrl },
+              { text: "Publicité Google", url: CONFIG.googleAdsUrl }
+            ],
+            after: "Vous pouvez réinitialiser ou désactiver la personnalisation des annonces dans Paramètres Android → Google → Annonces."
+          },
+          {
+            h: "3. Achats intégrés (Google Play)",
+            p: ["Les achats intégrés sont traités exclusivement par Google Play. Nous n'accédons jamais à vos données bancaires."]
+          },
+          {
+            h: "4. Notifications locales et suppression des données",
+            p: ["Les rappels quotidiens sont programmés uniquement sur votre appareil. L'application s'adresse à un public général de 13 ans et plus. Pour supprimer toutes vos données locales, effacez le stockage de l'application ou désinstallez-la."]
+          },
+          {
+            h: "5. Contact",
+            p: ["Pour toute question concernant cette politique, contactez-nous :"],
+            contact: true
+          }
+        ],
+        contactLabel: "E-mail de support :",
+        devLabel: "Développeur :"
+      },
+      "es": {
+        htmlLang: "es",
+        badge: "MofuEnaga",
+        title: "Política de Privacidad",
+        subtitle: "Para la aplicación Android MofuEnaga",
+        updated: `Fecha de vigencia: ${CONFIG.effectiveDate} | Package ID: ${CONFIG.packageId}`,
+        lead: `Gracias por jugar MofuEnaga (${CONFIG.developerName}). Esta política explica cómo la aplicación maneja los datos locales y los servicios de terceros.`,
+        sections: [
+          {
+            h: "1. Datos guardados localmente",
+            p: ["No se requiere registro ni cuenta. Todo tu progreso, colecciones y ajustes se guardan únicamente en tu dispositivo y nunca se suben a servidores del desarrollador."]
+          },
+          {
+            h: "2. Publicidad (Google AdMob)",
+            p: ["Los anuncios con recompensa opcionales son servidos por Google AdMob, que puede recopilar o procesar el ID de publicidad del dispositivo, ubicación aproximada (por IP), datos técnicos e interacciones con anuncios según las políticas de Google."],
+            links: [
+              { text: "Política de Privacidad de Google", url: CONFIG.googlePrivacyUrl },
+              { text: "Cómo usa Google los datos publicitarios", url: CONFIG.googleAdsUrl }
+            ],
+            after: "Puedes restablecer o desactivar los anuncios personalizados en Ajustes de Android → Google → Anuncios."
+          },
+          {
+            h: "3. Compras integradas (Google Play)",
+            p: ["Todas las compras dentro de la app se procesan de forma segura mediante Google Play. Nunca accedemos ni almacenamos tu información de pago."]
+          },
+          {
+            h: "4. Notificaciones locales y eliminación de datos",
+            p: ["Los recordatorios diarios se programan solo en tu dispositivo. La app está dirigida a público general mayor de 13 años. Puedes eliminar todos los datos locales borrando el almacenamiento de la app o desinstalándola."]
+          },
+          {
+            h: "5. Contacto",
+            p: ["Si tienes preguntas sobre esta política, escríbenos a:"],
+            contact: true
+          }
+        ],
+        contactLabel: "Correo de soporte:",
+        devLabel: "Desarrollador:"
+      }
+    };
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get("lang") || "").trim();
+      if (q && CONTENT[q]) return q;
+      const nav = (navigator.language || "zh-TW").toLowerCase();
+      if (nav.startsWith("zh-cn") || nav.startsWith("zh-sg") || nav.includes("hans")) return "zh-CN";
+      if (nav.startsWith("zh")) return "zh-TW";
+      if (nav.startsWith("ja")) return "ja";
+      if (nav.startsWith("ko")) return "ko";
+      if (nav.startsWith("de")) return "de";
+      if (nav.startsWith("fr")) return "fr";
+      if (nav.startsWith("es")) return "es";
+      return "en";
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render(langCode) {
+      const data = CONTENT[langCode] || CONTENT["en"];
+      document.documentElement.lang = data.htmlLang;
+      document.title = `${data.title} — MofuEnaga`;
+
+      const bar = document.getElementById("langBar");
+      bar.innerHTML = LANGS.map(
+        (l) =>
+          `<button type="button" class="lang-btn ${l.code === langCode ? "active" : ""}" data-lang="${l.code}">${l.label}</button>`
+      ).join("");
+      bar.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const next = btn.getAttribute("data-lang");
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", next);
+          window.history.replaceState({}, "", url.toString());
+          render(next);
+        });
+      });
+
+      const sectionsHtml = data.sections
+        .map((sec) => {
+          let html = `<section><h2>${escapeHtml(sec.h)}</h2>`;
+          if (sec.p) {
+            html += sec.p.map((line) => `<p>${escapeHtml(line)}</p>`).join("");
+          }
+          if (sec.ul) {
+            html += `<ul>${sec.ul.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+          }
+          if (sec.links) {
+            html += `<ul>${sec.links
+              .map(
+                (lk) =>
+                  `<li><a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lk.text)}</a></li>`
+              )
+              .join("")}</ul>`;
+          }
+          if (sec.after) {
+            html += `<p>${escapeHtml(sec.after)}</p>`;
+          }
+          if (sec.contact) {
+            html += `
+              <div class="contact-box">
+                <div><strong>${escapeHtml(data.devLabel)}</strong>${escapeHtml(CONFIG.developerName)}</div>
+                <div><strong>${escapeHtml(data.contactLabel)}</strong><a href="mailto:${escapeHtml(CONFIG.supportEmail)}">${escapeHtml(CONFIG.supportEmail)}</a></div>
+              </div>
+            `;
+          }
+          html += `</section>`;
+          return html;
+        })
+        .join("");
+
+      document.getElementById("policyCard").innerHTML = `
+        <header class="hero">
+          <div class="badge">${escapeHtml(data.badge)}</div>
+          <h1>${escapeHtml(data.title)}</h1>
+          <p class="subtitle">${escapeHtml(data.subtitle)}</p>
+          <div class="meta">${escapeHtml(data.updated)}</div>
+        </header>
+        <p class="lead">${escapeHtml(data.lead)}</p>
+        ${sectionsHtml}
+      `;
+    }
+
+    render(detectInitialLang());
+  </script>
+</body>
+</html>
